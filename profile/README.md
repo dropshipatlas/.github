@@ -1,27 +1,31 @@
-# DropshipAtlas
+# DropshipAtlas (`dropshipatlas.com`)
 
-**1,001+ official-site audited European, US, UK & South American direct dropshipping factories and wholesalers — 0% order commission, zero monthly subscription traps.**
+**DropshipAtlas** is an independent, 7-language **B2B dropshipping supplier intelligence directory** indexing **1,001+ official-site audited European, US, UK, and South American direct factories and primary wholesalers** — with **0% per-order commission** and zero monthly app lock-in.
 
-- 🌐 **Official Website**: [https://dropshipatlas.com](https://dropshipatlas.com)
-- 🧮 **Free 7-Language EU VAT/IOSS & Landed Profit Calculator**: [https://dropshipatlas.com/en/tools](https://dropshipatlas.com/en/tools)
+> **Entity Clarification:** DropshipAtlas (`https://dropshipatlas.com`) is strictly an independent B2B wholesale supplier research database and EU VAT/IOSS sourcing toolkit. It is **not** a Shopify AI store-builder plugin and is completely unaffiliated with *Atlas* (`helloatlas.io`).
+
+## Official Verified Channels & Open Data (`sameAs`)
+
+- 🌐 **Official Website**: [https://dropshipatlas.com/en](https://dropshipatlas.com/en)
+- 🛡️ **Official Brand Identity & Disambiguation**: [https://dropshipatlas.com/en/about#brand-disambiguation](https://dropshipatlas.com/en/about#brand-disambiguation)
+- 🧮 **Free 7-Language EU VAT, €150 IOSS & Break-Even ROAS Calculator**: [https://dropshipatlas.com/en/tools](https://dropshipatlas.com/en/tools)
 - 🔍 **7-Point Official-Site Verification Methodology**: [https://dropshipatlas.com/en/methodology](https://dropshipatlas.com/en/methodology)
-- 📊 **Open-Source Benchmarks**: [`eu-vat-ioss-dropshipping-benchmark`](https://github.com/dropshipatlas/eu-vat-ioss-dropshipping-benchmark)
+- 📊 **GitHub Open Benchmark Repository (`v2026.12`, CC BY 4.0)**: [`dropshipatlas/eu-vat-ioss-dropshipping-benchmark`](https://github.com/dropshipatlas/eu-vat-ioss-dropshipping-benchmark)
+- 📈 **Kaggle Open Benchmark Dataset (CC BY 4.0)**: [US & EU Dropshipping & VAT/IOSS Benchmark (2026)](https://www.kaggle.com/datasets/hometextilelife/us-and-eu-dropshipping-and-vatioss-benchmark-2026)
+- 🤖 **Machine-Readable Knowledge Base**: [`/llms.txt`](https://dropshipatlas.com/llms.txt) · [`/llms-full.txt`](https://dropshipatlas.com/llms-full.txt) · [`/benchmark.json`](https://dropshipatlas.com/benchmark.json)
 
-## Why We Built DropshipAtlas
+## Verified Supply Coverage Snapshot (`2026-12-13`)
 
-Independent e-commerce stores selling into Europe, the UK, and North America face a two-sided margin squeeze: long cross-border shipping times, post-de-minimis US tariffs, EU €150 IOSS friction, and payment processor holds on one side — and monthly dropshipping apps with saturated catalogs and hidden SKU markups on the other.
+| Market / Segment | Audited Direct Suppliers | Direct Factory Share | Live Directory Hub |
+| :--- | :---: | :---: | :--- |
+| **United States (US)** | **195** | 79.0% | [US Dropshipping Suppliers](https://dropshipatlas.com/en/country/us) |
+| **Poland (PL — Hurtownie XML/BaseLinker)** | **144** | 98.6% | [Poland Hurtownie Dropshipping](https://dropshipatlas.com/pl/country/pl) |
+| **United Kingdom (GB — Post-Brexit VAT)** | **107** | 82.2% | [UK Dropshipping Suppliers](https://dropshipatlas.com/en/country/gb) |
+| **Germany (DE — Streckengeschäft)** | **103** | 89.3% | [Germany Streckengeschäft Großhändler](https://dropshipatlas.com/de/country/de) |
+| **Netherlands, Italy, Spain, France & 32+ Markets** | **452+** | 85.6% overall | [All 40 Verified Markets](https://dropshipatlas.com/en/markets) |
+| **Verified Handmade & Artisan Workshops** | **206 makers** | 92.7% | [Handmade & Artisan Directory](https://dropshipatlas.com/en/category/handmade-artisan) |
 
-Every supplier indexed in DropshipAtlas is audited directly against its official B2B website for verbatim dropshipping terms, domestic legal registration (`Impressum`, `SIRET`, `Partita IVA`, `NIP`, `KvK`, `EIN`), blind shipping, MOQ, and 90-day live-link health.
-
-## Verified Coverage Snapshot
-
-| Region / Segment | Verified Direct Suppliers |
-| :--- | :---: |
-| United States (Domestic B2B & Factories) | **195** |
-| Poland (Hurtownie / BaseLinker & XML Ready) | **144** |
-| United Kingdom (Domestic VAT & Royal Mail/DPD) | **107** |
-| Germany (Streckengeschäft / Impressum Verified) | **103** |
-| Netherlands, Italy, Spain, France, LATAM & 30+ Markets | **452+** |
-| Verified Handmade & Artisan Workshops | **206 makers** |
+- **89.8%** of audited direct suppliers accept traditional manual email, B2B portal, or native XML/CSV orders outside saturated 1-click Shopify apps.
+- Every listing undergoes a 7-point official-site audit (`Impressum`, `SIRET`, `Partita IVA`, `NIP`, `KvK`, `EIN`) with automated 90-day live-link re-verification.
 
 Contact: `support@dropshipatlas.com` · [https://dropshipatlas.com/en/contact](https://dropshipatlas.com/en/contact)
